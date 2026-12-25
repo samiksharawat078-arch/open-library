@@ -4,9 +4,9 @@ A page that searches the free Open Library catalogue and shows each book's cover
 
 **Built for:** Workora Web Development, Task 4 (Book Finder with a Public API)
 
-**See it live:** PASTE YOUR LIVE ADDRESS HERE
+**See it live:**  https://samiksharawat078-arch.github.io/open-library/
 
-![Page Turner in a browser](screenshot.png)
+![Page Turner in a browser](image3.png)
 
 ## What it does
 
@@ -28,9 +28,9 @@ You need Node.js 20 or newer for the small web server and the checks. There is n
 
 ## How I checked it
 
-- `node check.mjs` runs the checks that came with the task.
-- WRITE ONE OR TWO LINES ON WHAT ELSE YOU TESTED BY HAND.
+- node check.mjs passed all 21 checks.
+- I tested a real search, sorting and year filters, no results, the slow and failed demo states, and two quick searches to check cancellation.
 
 ## What this project taught me
 
-WRITE TWO OR THREE SENTENCES IN YOUR OWN WORDS: WHAT WAS NEW, WHAT WAS HARD, WHAT YOU WOULD DO NEXT.
+I learned how to request data from a public API with fetch, async, and await, then turn the response into book cards. Handling missing book details and different loading and error states was challenging. Next, I’d like to add a feature such as loading more results.
